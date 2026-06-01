@@ -6,6 +6,7 @@ import { Faq } from "@/components/site/faq";
 import { Hero } from "@/components/site/hero";
 import { Pricing } from "@/components/site/pricing";
 import { Process } from "@/components/site/process";
+import { RealityCheck } from "@/components/site/reality-check";
 import { Services } from "@/components/site/services";
 import { SuitableClients } from "@/components/site/suitable-clients";
 import { TrustSignals } from "@/components/site/trust-signals";
@@ -18,6 +19,7 @@ export default function Home() {
         <Hero />
         <TrustSignals />
         <Services />
+        <RealityCheck />
         <SuitableClients />
         <CaseStudies />
         <Process />

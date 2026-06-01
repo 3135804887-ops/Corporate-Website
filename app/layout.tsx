@@ -12,6 +12,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "zh_CN",
   },
+  icons: {
+    icon: "/images/qingxu-ai-mark-cropped.png",
+  },
 };
 
 export const viewport: Viewport = {

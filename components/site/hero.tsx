@@ -27,6 +27,14 @@ export function Hero() {
             </li>
           ))}
         </ul>
+        <div className="hero-brief" aria-label="需求梳理判断方式">
+          {hero.brief.map((item) => (
+            <div key={item.label}>
+              <span>{item.label}</span>
+              <strong>{item.value}</strong>
+            </div>
+          ))}
+        </div>
       </div>
       <div className="hero-media" aria-label="需求梳理工作场景">
         <Image
@@ -37,8 +45,8 @@ export function Hero() {
           priority
         />
         <div className="hero-panel">
-          <span>一次需求梳理会确认</span>
-          <strong>目标、流程、范围、预算、维护</strong>
+          <span>不是先做大而全</span>
+          <strong>先确认最小可上线版本</strong>
         </div>
       </div>
     </section>

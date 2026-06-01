@@ -17,6 +17,7 @@ export function Process() {
             <div>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
+              <small>{step.artifact}</small>
             </div>
           </li>
         ))}

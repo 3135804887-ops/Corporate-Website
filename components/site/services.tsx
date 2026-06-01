@@ -7,8 +7,8 @@ export function Services() {
       <SectionHeading
         id="services-title"
         eyebrow="服务范围"
-        title="先解决清楚的问题，再逐步扩展系统"
-        description="每类服务都会先确认适合场景、交付内容和不包含事项，避免一开始就把项目做大。"
+        title="服务不是菜单，先看你的业务卡在哪里"
+        description="同样叫官网、小程序或后台，实际范围可能差很多。这里把适合场景、常见交付和默认不包含的部分都写出来。"
       />
       <div className="service-grid">
         {services.map((service) => {
@@ -28,7 +28,11 @@ export function Services() {
                   ))}
                 </ul>
               </div>
-              <small>{service.clarify}</small>
+              <details>
+                <summary>开始前要说清</summary>
+                <p>{service.clarify}</p>
+                <p>{service.boundary}</p>
+              </details>
             </article>
           );
         })}

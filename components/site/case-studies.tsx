@@ -7,8 +7,8 @@ export function CaseStudies() {
       <SectionHeading
         id="cases-title"
         eyebrow="示例场景"
-        title="用模拟案例说明合作方式，不冒充真实客户"
-        description="下面内容只用于解释不同项目会如何拆解需求和交付，不代表已经完成的真实客户案例。"
+        title="用模拟案例说明怎么拆，不冒充真实客户"
+        description="下面内容只用于解释不同项目会如何判断第一阶段、控制范围和交付资料，不代表已经完成的真实客户案例。"
       />
       <div className="case-grid">
         {cases.map((item) => (
@@ -27,6 +27,10 @@ export function CaseStudies() {
               <div>
                 <dt>交付</dt>
                 <dd>{item.output}</dd>
+              </div>
+              <div>
+                <dt>边界</dt>
+                <dd>{item.check}</dd>
               </div>
             </dl>
           </article>
